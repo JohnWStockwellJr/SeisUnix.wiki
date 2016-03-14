@@ -1,4 +1,7 @@
-{{#invoke:main|main}}
+{{#invoke:main|main}}<noinclude>
+{{documentation}}
+<!-- Categories go on the /doc subpage, and interwikis go on Wikidata. -->
+</noinclude>
 
 
 == About ==
