@@ -1,6 +1,8 @@
+{{Template:Main}}
+
 Welcome to the SeisUnix wiki!
 
-= About ==
+== About ==
 
 {{Main | History}}
 
