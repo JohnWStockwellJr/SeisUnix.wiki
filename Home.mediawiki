@@ -46,8 +46,9 @@ Seismic Unix has many of the processes needed on the geophysical processing. It 
 
 == Awards ==
 
-* 1994 — University to Industry award from the Colorado chapter of the Technology Transfer Society
+* 2014 — [http://seg.org Society of Exploration Geophysicists] Presidential Award
 * 2002 — [http://seg.org Society of Exploration Geophysicists] Special Commendation
+* 1994 — University to Industry award from the Colorado chapter of the Technology Transfer Society
 
 == Guides ==
 
@@ -65,4 +66,4 @@ Seismic Unix has a very large community. Many laboratories and individual resear
 == Software Engineering & Development==
 Some basic introduction to  software engineering and further development of SU
 
-{{Main|Software Engineering}}
+''Main article'' [[Software Engineering]]
