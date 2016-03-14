@@ -1,4 +1,4 @@
-[Return to the main page https://github.com/JohnWStockwellJr/SeisUnix/wiki]
+[https://github.com/JohnWStockwellJr/SeisUnix/wiki ''Return to the Main Page'']
 
 
 
