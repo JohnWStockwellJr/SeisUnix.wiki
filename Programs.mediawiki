@@ -14,7 +14,7 @@ The following codes are for the conversion and manipulation of binary or ASCII d
 
 ==== Floats ====
 * [[a2b]] ''convert ASCII floats to binary''
-* [[b2a] ''convert binary floats to ASCII''
+* [[b2a]] ''convert binary floats to ASCII''
 
 ==== Integers ====
 * [[a2i]] ''convert ASCII ints to binary''
