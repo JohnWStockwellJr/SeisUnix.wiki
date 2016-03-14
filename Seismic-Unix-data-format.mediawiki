@@ -1,3 +1,7 @@
+[[Return to the Main Page|https://github.com/JohnWStockwellJr/SeisUnix/wiki]]
+
+
+
 Here will have an explanation of how SU data is, it's headers and how they are organized in a big SU file with more than one gather:
 
 {|
@@ -214,3 +218,5 @@ Here will have an explanation of how SU data is, it's headers and how they are o
 |-
 | - || 8 || 233-240 || Unassigned -- for optional information.
 |}
+
+[[Return to the Main Page|https://github.com/JohnWStockwellJr/SeisUnix/wiki]]
