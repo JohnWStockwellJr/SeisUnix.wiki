@@ -1,6 +1,6 @@
-= WTUNCOMP - UNCOMPression of WT compressed data    =             
+== WTUNCOMP - UNCOMPression of WT compressed data    ==             
                                                                         
-::   wtuncomp \< stdin \> sdtout                                            
+<source wtuncomp < stdin > sdtout </source>                                           
                                                                         
 :: Required Parameters:                                                   
 ::   none                                                                
