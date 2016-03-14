@@ -13,53 +13,53 @@ internal format of the SU package is derived from the SEGY type.
 The following codes are for the conversion and manipulation of binary or ASCII data.
 
 ==== Floats ====
-* '''a2b''' ''convert ASCII floats to binary''
-* '''b2a''' ''convert binary floats to ASCII''
+* [[a2b]] ''convert ASCII floats to binary''
+* [[b2a] ''convert binary floats to ASCII''
 
 ==== Integers ====
-* {{su|a2i}} ''convert ASCII ints to binary''
-* {{su|i2a}} ''convert binary ints to ASCII''
+* [[a2i]] ''convert ASCII ints to binary''
+* [[i2a]] ''convert binary ints to ASCII''
 
 === Float to IBM tape, IBM tape to float ===
-* {{su|float2ibm}} ''convert native binary floats to IBM tape floats''
-* {{su|ibm2float}} ''convert IBM tape floats to native binary floats''
+* [[float2ibm]] ''convert native binary floats to IBM tape floats''
+* [[ibm2float]] ''convert IBM tape floats to native binary floats''
 
 === Fortran to C binary floats, C to fortran binary floats ===
 
-* {{su|ftnstrip}} ''convert a file of binary data plus record delimiters created via Fortran to a file containing only binary values (as created via C) ''
-* {{su|ftnunstrip}} ''convert C binary floats to Fortran style floats ''
+* [[ftnstrip]] ''convert a file of binary data plus record delimiters created via Fortran to a file containing only binary values (as created via C) ''
+* [[ftnunstrip]] ''convert C binary floats to Fortran style floats ''
 
 === Hexadecimal floats to binary (for extracting data from PostScript images) ===
 
-* {{su|h2b}} ''convert 8 bit hexidecimal floats to binary''
+* [[h2b]] ''convert 8 bit hexidecimal floats to binary''
 
 === Binary-to-binary conversion of ints, floats, longs, shorts, chars, doubles ===
-* {{su|recast}} ''recast data type, i.e., convert from one data type to another''
+* [[recast]] ''recast data type, i.e., convert from one data type to another''
 
 == Manipulation of binary data ==
 
 ===Resampling===
-* {{su|resamp}} ''Resample the 1st dimension of a 2-dimensional function f(x<sub>1</sub>,x<sub>2</sub>)''
-* {{su|unisam}} ''Uniformly sample a 1-D function y(x) specified as (x,y)-pairs''
-* {{su|unisam2}} ''Uniformly sample a 2-D function f(x<sub>1</sub>,x<sub>2</sub>) ''
+* [[resamp]] ''Resample the 1st dimension of a 2-dimensional function f(x<sub>1</sub>,x<sub>2</sub>)''
+* [[unisam]] ''Uniformly sample a 1-D function y(x) specified as (x,y)-pairs''
+* [[unisam2]] ''Uniformly sample a 2-D function f(x<sub>1</sub>,x<sub>2</sub>) ''
 
 === Subsampling ===
-* {{su|subset}} ''Select a subset of the samples from a 3-dimensional dataset''
+* [[subset]] ''Select a subset of the samples from a 3-dimensional dataset''
 
 === Reformatting ===
-* {{su|xy2z}} ''Convert (x,y)-pairs to spike z-values on a uniform grid''
-* {{su|z2xyz}} ''Convert binary floats representing z-values to ASCII form in (x,y,z)-ordered triples''
-* {{su|regrid3}} ''Rewrite a n<sub>i,3</sub> {{times}} n<sub>i,2</sub> {{times}} n<sub>i,1</sub> grid to a n<sub>o,3</sub> {{times}} n<sub>o,2</sub> {{times}} n<sub>o,1</sub> 3-D grid''
+* [[xy2z]] ''Convert (x,y)-pairs to spike z-values on a uniform grid''
+* [[z2xyz]] ''Convert binary floats representing z-values to ASCII form in (x,y,z)-ordered triples''
+* [[regrid3]] ''Rewrite a n<sub>i,3</sub> {{times}} n<sub>i,2</sub> {{times}} n<sub>i,1</sub> grid to a n<sub>o,3</sub> {{times}} n<sub>o,2</sub> {{times}} n<sub>o,1</sub> 3-D grid''
 
 === File Arithmetic  ===
-* {{su|farith}} ''Perform simple arithmetic with binary files''
+* [[farith]] ''Perform simple arithmetic with binary files''
 
 === Transposing  ===
-* {{su|transp}} ''Transpose an n<sub>1</sub> {{times}} n<sub>2</sub> element matrix''
+* [[transp]] ''Transpose an n<sub>1</sub> {{times}} n<sub>2</sub> element matrix''
 
 === Byte swapping a binary file ===
 It is not uncommon for there to be issues of transporting data from high byte (big endian) to low byte (little endian) platforms.
-* {{su|swapbytes}} ''Swap the bytes of various data types''
+* [[swapbytes]] ''Swap the bytes of various data types''
 
 = File Statistical Parameters =
 == Entropy of a binary file ==
