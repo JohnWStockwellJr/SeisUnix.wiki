@@ -1,13 +1,14 @@
 == WPC1COMP2 --- COMPress a 2D seismic section trace-by-trace using Wavelet Packets          ==                               
  
 Usage:                                                                      
+
 ::<source> wpc1comp2 < stdin n1= [optional parameters ] > stdout           </source>       
                                                                        
  Required Parameters:                                                  
- ::<source>n1=                    number of samples in each trace         </source> 
+::<source>n1=                    number of samples in each trace         </source> 
                                                                        
  Optional Parameters:                                                  
-::<source> error=0.01              relative RMS allowed in compress          </source>      
+::<source> error=0.01             relative RMS allowed in compress          </source>      
                                                                        
  Notes:                                                                
   This program is used to compress a 2D section using 1D method.        
