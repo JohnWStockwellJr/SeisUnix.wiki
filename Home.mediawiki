@@ -36,11 +36,12 @@ Long term, a better approach is write a shell script (Bourne shell or bash, DON'
 
 == SU Data ==
 
-{{Main|Seismic Unix data format}}
+
+''Main article:'' [[Seismic Unix data format]]
 
 == SU Programs ==
 
-{{Main|Programs}}
+''Main article:'' [[Programs]]
 
 Seismic Unix has many of the processes needed on the geophysical processing. It is possible to use it to manipulate and create your own seismograms, and also to convert them between the SU standard file and the industry standard, the [http://walter.kessinger.com/work/segy.html SEG Y].
 
