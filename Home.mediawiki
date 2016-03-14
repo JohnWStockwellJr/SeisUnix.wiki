@@ -1,6 +1,6 @@
 == About ==
 
-{{Main | History}}
+''Main article:'' [[History]]
 
 The CWP/SU:'''Seismic Un*x''' is an open source seismic utilities package supported by the Center for Wave Phenomena (CWP) at the [http://www.mines.edu Colorado School of Mines] (CSM). The package provides an instant seismic research and processing environment
 for users running on all Unix and Unix-like operating systems, which include the operating systems whose names begin in "U" and
