@@ -1,5 +1,7 @@
 == WPCUNCOMPRESS --- UNCOMPRESS a 2D section   ==                           
-                                                                       
+    
+Usage:
+                                                                   
 ::<source> wpc1uncompress < stdin > stdout    </source>                                    
                                                                        
  Required Parameters:                                                  
