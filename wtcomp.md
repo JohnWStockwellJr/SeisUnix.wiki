@@ -1,8 +1,11 @@
 == WTCOMP - COMPression of WT compressed data    ==             
-                                                                        
+ 
+:: Usage:
+                                                                       
 ::<source> wtcomp < stdin > sdtout </source>                                           
                                                                         
 :: Required Parameters:   
+
 :::: <source> n1=  </source>                  number of samples in the fast (first) dimension 
 :::: <source> n2=  </source>                  number of samples in the slow (second) dimension
                                            
