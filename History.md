@@ -9,3 +9,6 @@ In 1986, Shuki Ronen brought this work to the CWP at Colorado School of Mines du
 John Stockwell's involvement with SU began in 1989. He was largely responsible for the Makefile structure in the package. He has been the main contact for the project since the first public release of SU in September 1992 (Release 19). After Jack Cohen's death in 1996, Stockwell assumed the role of principal investigator of the SU project and has since remained in that capacity. The number of lines of code have more than quadrupled from 1996 to 2011.
 
 There have been many contributors to SU over the past two decades. Many CWP students, as well as geophysicists from around the globe have contributed suggestions as well as code to the package. Some codes have been written in response to frequently asked questions. 
+
+
+[[Return to the Main Page|https://github.com/JohnWStockwellJr/SeisUnix/wiki]]
