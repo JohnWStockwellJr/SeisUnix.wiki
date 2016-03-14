@@ -1,6 +1,5 @@
-{{Template:main}}
+{{#invoke:main|main}}
 
-Welcome to the SeisUnix wiki!
 
 == About ==
 
