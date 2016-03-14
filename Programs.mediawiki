@@ -761,7 +761,7 @@ identifying keyword.
 : [[supack2]] ''Pack segy trace data into 2 byte shorts''
 : [[suunpack2]] ''Unpack segy trace data from shorts to floats''
 
-;Wavelet Transforms
+;Wavelet Transform-based
 : [[wpc1comp2]] ''Compress a 2D seismic section trace-by-trace using Wavelet Packets''
 : [[wpc1uncomp2]] ''Uncompress a 2D seismic section, which has been compressed using Wavelet Packets''
 : [[wpccompress]] ''Compress a 2D section using Wavelet Packets''
