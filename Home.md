@@ -1,4 +1,4 @@
-{{Template:Main}}
+{{Template:main}}
 
 Welcome to the SeisUnix wiki!
 
