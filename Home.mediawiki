@@ -64,7 +64,7 @@ Seismic Unix has a very large community. Many laboratories and individual resear
 * [https://mailman.mines.edu/mailman/listinfo/seisunix Subscribe to the SU mailing list]
 * [https://mailman.mines.edu/pipermail/seisunix/ SU mailing list archives]
 
-===Note===
+==Installation Notes==
 
 Most system headers have a dazzling variety  of {{c|#if}} conditionals.  If you specify the wrong flags for your system the compile can get confused in interesting ways. If your system requires certain things in CFLAGS, they need to be defined on the OPTC line of {{bash|Makefile.config}}.  Otherwise, they won't be passed to all the Makefiles.  The CFLAGS used for many portions of CWP/SU are defined in the
 file {{bash|${CWPROOT}/src/Rules/cflags.rules}} rather than the CFLAGS line in {{bash|Makefile.config}}
