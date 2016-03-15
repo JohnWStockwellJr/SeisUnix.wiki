@@ -1,14 +1,14 @@
-Seismic Unix install on Solaris
-OpenIndiana
+==Seismic Unix install on Solaris==
+===OpenIndiana===
 
 This describes a very basic install on OpenIndiana. Experienced admins and developers will doubtless want to do something more sophisticated. The Solaris 10 and OpenSolaris procedures are very similar, the primary difference being that Solaris 10 normally installs the system headers rather than the current fashion of leaving them out and forcing the user to do it as a separate step.
 
 Download the Oracle/Sun Studio 12 development suite from:
 
-http://www.oracle.com/technetwork/server-storage/solarisstudio/downloads/index.html
+<source> http://www.oracle.com/technetwork/server-storage/solarisstudio/downloads/index.html </source>
 
 Become root (or use pfexec) and install Studio and the system headers:
-
+<source>
 $ su -
 $ mkdir /opt/tmp
 $ cd /opt/tmp
@@ -20,6 +20,7 @@ $ pkg install pkg:/developer/library/lint
 $ pkg install pkg:/library/motif
 $ mkdir /app
 $ chmod 1777 /app
+</source>
 
 As a regular user:
 
