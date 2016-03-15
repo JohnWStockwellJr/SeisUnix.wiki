@@ -4,7 +4,7 @@
 
 Here will have an explanation of how SU data is, it's headers and how they are organized in a big SU file with more than one gather:
 
-{|
+{| class="wikitable"
 |-
 |+ SEG-Y Data Exchange Format, Rev. 0 and Rev. 1, with Seismic Un*x keys
 |-
