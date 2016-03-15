@@ -1,4 +1,4 @@
-his page is intended to be a generic workflow for how to manually install Seismic Unix from Source on a modern Linux System. Specific instructions on [[Seismic Unix install on Ubuntu|installing Seismic Unix on Ubuntu]] are also available. Archlinux users [[Seismic Unix install on Archlinux|may install Seismic Unix]] directly from AUR.
+This page is intended to be a generic workflow for how to manually install Seismic Unix from Source on a modern Linux System. Specific instructions on [[Seismic Unix install on Ubuntu|installing Seismic Unix on Ubuntu]] are also available. Archlinux users [[Seismic Unix install on Archlinux|may install Seismic Unix]] directly from AUR.
 
 ==How to get it== 
 
