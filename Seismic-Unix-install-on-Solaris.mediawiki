@@ -25,20 +25,23 @@ $ chmod 1777 /app
 As a regular user:
 
 Download SU from CWP:
-
-http://www.cwp.mines.edu/cwpcodes/index.html
+<source>
+http://www.cwp.mines.edu/cwpcodes/index.html </source>
 
 Create an installation directory and unpack SU
 
+<source>
 $ mkdir -p /app/cwp/42.11
 $ cd /app/cwp/42.11
 $ gzcat /home/rhb/Downloads/cwp_su_all_42R11.tgz | tar xf -
 $ CWPROOT=`pwd`
 $ export CWPROOT
 $ alias make=gmake
+</source>
 
 Edit Makefile.config. This is an example, you may wish to choose other settings:
 
+<source>
 SHELL = /bin/sh
 ROOT = $(CWPROOT)
 ENDIANFLAG = -DCWP_LITTLE_ENDIAN
@@ -70,20 +73,22 @@ IMOTIF = /usr/dt/include
 LMOTIF = /usr/dt/lib
 include $(CWPROOT)/src/Rules/cflags.rules
 include $(CWPROOT)/src/Rules/suffix.rules
-include $(CWPROOT)/src/Rules/misc.rules
+include $(CWPROOT)/src/Rules/misc.rules\
+</source>
 
 Then install the components you want:
 
+<source>
 $ make install 
 $ make xtinstall 
 $ make finstall  
 $ make mglinstall 
 $ make utils     
 $ make xminstall
+</source>
 
-
-v · d · e Seismic Unix install
-Platform	
+==v · d · e Seismic Unix install==
+===Platform	==
 
     Linux (Ubuntu, Archlinux) Mac OS X Solaris Windows
 
