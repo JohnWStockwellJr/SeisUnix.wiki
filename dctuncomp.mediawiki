@@ -5,9 +5,7 @@ Usage:
 									
 Required Parameters:							
 :none									
- 
 Optional Parameters:							: 
 :none									
-									
 Notes:								
 :The input of this program is a file compressed by dctcomp.
