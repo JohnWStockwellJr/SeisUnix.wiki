@@ -7,4 +7,4 @@ Required parameters:
 :none							
 						        	
 Optional parameter: 						
-<source>	gpow=0.5	exponent used to compress the dynamic range of the traces </source>
+<source>   gpow=0.5	exponent used to compress the dynamic range of the traces </source>
