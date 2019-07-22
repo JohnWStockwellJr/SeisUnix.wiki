@@ -6,7 +6,7 @@ The CWP/SU:'''Seismic Un*x''' is an open source seismic utilities package suppor
 for users running on all Unix and Unix-like operating systems, which include the operating systems whose names begin in "U" and
 end in "X", Mac OS X, Linux, Free BSD Unix, and the Cygwin32 system for Windows PCs.
 
-New users are encouraged to visit the [http://www.cwp.mines.edu/cwpcodes/index.html Seismic Unix Home page] where you can download a copy of the latest release.
+New users are encouraged to visit the new home of the Seismic Un*x project [https://wiki.Seismic-Unix.org Seismic Unix dot Org] where you can download a copy of the latest release.
 
 == Syntax ==
 
