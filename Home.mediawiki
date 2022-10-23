@@ -77,6 +77,58 @@ file {{bash|${CWPROOT}/src/Rules/cflags.rules}} rather than the CFLAGS line in {
 
 [[Category:Installation]]
 
+== Ubuntu 20.04 ==
+
+If you get errors about "rpc" you may need to install the codes with the XDR option
+turned off.
+
+In Makefile.config (I assume you are using the Makefile.config for Linux Ubuntu 20.04):
+
+change line 45 from
+#XDRFLAG =
+to
+XDRFLAG =
+
+$ cd $CWPROOT/src
+$ make remake
+$ make xtremake
+
+Here are a collection of installations that may need to be be performed in order to be ready to
+
+install the Seismic Unix codes.
+
+$ sudo apt-get install xorg
+$ sudo apt-get update
+$ sudo apt-get install xorg
+$ sudo apt-get install gcc
+$ sudo apt-get install libx11-dev
+$ sudo apt-get install libxt-dev
+$ sudo apt-get install libxext-dev
+$ sudo apt-get install make
+$ sudo apt-get install libmotif-dev
+change line 45 from
+#XDRFLAG =
+to
+XDRFLAG =
+
+$ cd $CWPROOT/src
+$ make remake
+$ make xtremake
+
+Here are a collection of installations that may need to be be performed in order to be ready to
+
+install the Seismic Unix codes.
+
+$ sudo apt-get install xorg
+$ sudo apt-get update
+$ sudo apt-get install xorg
+$ sudo apt-get install gcc
+$ sudo apt-get install libx11-dev
+$ sudo apt-get install libxt-dev
+$ sudo apt-get install libxext-dev
+$ sudo apt-get install make
+$ sudo apt-get install libmotif-dev
+
 
 == Software Engineering & Development==
 Some basic introduction to  software engineering and further development of SU
